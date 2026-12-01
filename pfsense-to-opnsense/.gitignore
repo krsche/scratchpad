@@ -1,0 +1,20 @@
+# Firewall configuration exports and generated migration data, even if redacted.
+*.xml
+*.json
+*.csv
+*.enc
+/interface-mapping.md
+
+# Keep the sanitized example and shared editor settings.
+!/unbound-config-snippet.xml
+!/.vscode/settings.json
+
+# Local secrets, credentials, and backups.
+.env
+.env.*
+secrets*
+*.key
+*.pem
+*.p12
+*.pfx
+*.bak

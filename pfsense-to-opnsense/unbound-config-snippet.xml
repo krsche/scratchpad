@@ -1,0 +1,15 @@
+<hosts>
+  <host uuid="f9837204-0e55-4cfe-a9e1-682e1a31718f">
+    <enabled>1</enabled>
+    <hostname>myhost</hostname>
+    <domain>mydomain.arpa</domain>
+    <rr>A</rr>
+    <mxprio/>
+    <mx/>
+    <ttl/>
+    <server>10.0.0.1</server>
+    <txtdata/>
+    <addptr>1</addptr>
+    <description/>
+  </host>
+</hosts>
